@@ -1,0 +1,53 @@
+{
+  "explainer": "coefficient_contribution_fallback",
+  "global_feature_importance": [
+    {
+      "feature": "asset_log_value",
+      "importance": 0.5605494909231357
+    },
+    {
+      "feature": "precipitation_mm",
+      "importance": 0.19762345249047641
+    },
+    {
+      "feature": "route_risk_score",
+      "importance": 0.19463530480084518
+    },
+    {
+      "feature": "flood_risk",
+      "importance": 0.13628035093287438
+    },
+    {
+      "feature": "corridor_risk_score",
+      "importance": 0.11820883619642933
+    },
+    {
+      "feature": "product_type_crop",
+      "importance": 0.10137948278319445
+    },
+    {
+      "feature": "claim_severity_history",
+      "importance": 0.09855664783415864
+    },
+    {
+      "feature": "high_risk_zone_flag",
+      "importance": 0.06838272694389655
+    },
+    {
+      "feature": "asset_value",
+      "importance": 0.06551106538601544
+    },
+    {
+      "feature": "temperature_c",
+      "importance": 0.05612880852665255
+    },
+    {
+      "feature": "peril_factor",
+      "importance": 0.05126168764902633
+    },
+    {
+      "feature": "telemetry_risk_score",
+      "importance": 0.04789923641121752
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "model_name": "insurance-pricing-demo",
+  "model_version": "insurance_glm_20260402T032557Z",
+  "training_timestamp": "2026-04-02T03:25:57Z",
+  "framework": "scikit-learn",
+  "model_type": "GLM ensemble (Poisson + Gamma + Tweedie)",
+  "artifacts": {
+    "bundle": "models/insurance_bundle.pkl",
+    "preprocessor": "models/insurance_preprocessor.pkl",
+    "frequency_model": "models/insurance_frequency_model.pkl",
+    "severity_model": "models/insurance_severity_model.pkl",
+    "premium_model": "models/insurance_premium_model.pkl"
+  },
+  "data": {
+    "source": "synthetic_insurance_pricing",
+    "row_count": 4000,
+    "is_synthetic": true
+  },
+  "notes": "Legacy demo artifacts. No production or private data. Synthetic training only."
+}

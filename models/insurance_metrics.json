@@ -1,0 +1,104 @@
+{
+  "frequency": {
+    "mean_poisson_deviance": 1.0860643089607744,
+    "mae": 0.7174753256045192,
+    "rmse": 0.9363587201456911
+  },
+  "severity": {
+    "mean_gamma_deviance": 0.28095394196653806,
+    "mae": 3722.624951537455,
+    "rmse": 39218.94170353739
+  },
+  "premium": {
+    "mean_tweedie_deviance": 115.68733491152845,
+    "mae": 3007.25452116911,
+    "rmse": 6731.181011467762,
+    "calibration_bins": [
+      {
+        "count": 160.0,
+        "predicted_mean": 461.2502757097902,
+        "actual_mean": 530.7040042374999
+      },
+      {
+        "count": 160.0,
+        "predicted_mean": 1008.2109483120515,
+        "actual_mean": 1130.48821210625
+      },
+      {
+        "count": 160.0,
+        "predicted_mean": 1697.2408628806,
+        "actual_mean": 1687.5143290687497
+      },
+      {
+        "count": 160.0,
+        "predicted_mean": 2796.320719706791,
+        "actual_mean": 3042.23873330625
+      },
+      {
+        "count": 160.0,
+        "predicted_mean": 8999.695697603223,
+        "actual_mean": 10402.6517902
+      }
+    ]
+  },
+  "segments": {
+    "by_product": {
+      "cargo": {
+        "count": 256.0,
+        "mae": 3400.229298981724
+      },
+      "crop": {
+        "count": 264.0,
+        "mae": 3249.3892536970848
+      },
+      "route_delay": {
+        "count": 280.0,
+        "mae": 2419.664833642631
+      }
+    },
+    "by_corridor": {
+      "central_corridor": {
+        "count": 244.0,
+        "mae": 3437.3784990107697
+      },
+      "coastal_corridor": {
+        "count": 254.0,
+        "mae": 2891.735159514544
+      },
+      "north_corridor": {
+        "count": 302.0,
+        "mae": 2756.895803509822
+      }
+    },
+    "by_risk_band": {
+      "high": {
+        "count": 193.0,
+        "mae": 4988.542944974582
+      },
+      "low": {
+        "count": 374.0,
+        "mae": 1857.2000122630884
+      },
+      "medium": {
+        "count": 233.0,
+        "mae": 3212.111690853214
+      }
+    }
+  },
+  "stability": {
+    "numeric_feature_mean_shift": {
+      "asset_value": 267.8425070909434,
+      "historical_claims": 0.03312500000000007,
+      "premium_charged": 17.972603392812744,
+      "high_risk_zone_flag": 0.027812499999999962,
+      "comprehensive_coverage_flag": 0.0025000000000000577,
+      "peril_factor": 0.003643039687500238,
+      "region_factor": 0.004718749999999883,
+      "volatility_factor": 0.002225378749999951,
+      "base_damage_ratio": 0.00013396843750000664,
+      "severity_shape": 0.012113277187499882,
+      "inflation_factor": 0.0025629315624999816,
+      "expense_loading": 0.00022544415976352705
+    }
+  }
+}
